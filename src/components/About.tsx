@@ -104,7 +104,7 @@ export default function About() {
               <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-primary-blue/15 text-primary-blue">
                 <GraduationCap className="h-6 w-6" />
               </div>
-              <span className="font-mono text-3xl font-extrabold text-white tracking-tight">7.86</span>
+              <span className="font-mono text-3xl font-extrabold text-white tracking-tight">7.89</span>
               <span className="mt-1 font-mono text-[10px] uppercase tracking-wider text-gray-500 font-bold">Cumulative CGPA</span>
               <span className="mt-2 text-xs text-gray-400">Dr. N.G.P. Institute of Tech</span>
             </motion.div>
